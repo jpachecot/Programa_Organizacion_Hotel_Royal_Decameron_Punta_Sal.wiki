@@ -18,4 +18,6 @@ Fecha de Salida
 Total de Personas
 Código de Promoción
 2.-Enlazar todo a una base de datos para Reservas.
+MODELO:
+http://www.decameron.pe/promosite/index.php/es/decameron-peru/hoteles-peru/tumbes/royal-decameron-punta-sal
 
